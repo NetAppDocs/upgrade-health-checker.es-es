@@ -17,6 +17,17 @@ Descubre las novedades de Upgrade Health Checker (UHC). Puedes encontrar informa
 
 
 
+[[28-october-2026]]
+== 28 de octubre de 2026
+
+Esta actualización permite seleccionar automáticamente la versión más reciente del parche de ONTAP y muestra en el informe las versiones de actualización compatibles de ONTAP HotFix.
+
+* Permite seleccionar automáticamente la versión más reciente del parche de ONTAP mediante `--target-ontap-version=latest_patch` o usando el `config.yaml` archivo.
+* Las versiones compatibles de actualización de ONTAP HotFix ya figuran en el informe.
+
+
+
+
 [[15-october-2026]]
 == 15 de octubre de 2026
 
@@ -24,7 +35,7 @@ Esta actualización añade varias mejoras a la evaluación de riesgos de la vers
 
 * La evaluación de UHC ahora evalúa los riesgos de ONTAP con respecto a la versión de destino.
 * Los informes incluyen ahora los identificadores CVE, las puntuaciones CVSS y las versiones de corrección recomendadas.
-* UHC ahora permite seleccionar automáticamente la versión de ONTAP mediante el parámetro  `--target-ontap-version=recommended` o en el archivo  `config.yaml`.
+* UHC ahora admite seleccionar automáticamente la versión recomendada de ONTAP mediante el parámetro  `--target-ontap-version=recommended` o en el archivo  `config.yaml`.
 * Los informes incluyen ahora las versiones de firmware recomendadas.
 
 
